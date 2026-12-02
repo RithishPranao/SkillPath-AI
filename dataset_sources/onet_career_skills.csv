@@ -1,0 +1,281 @@
+Career,O*NET-SOC Code,Title,Element ID,Element Name,Skill_Group,Importance,Level,Mapping_Type
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.A.1.a,Reading Comprehension,Essential Skills,3.75,4.5,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.A.1.b,Active Listening,Essential Skills,3.75,4.12,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.A.1.c,Writing,Essential Skills,3.38,4.12,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.A.1.d,Speaking,Essential Skills,3.5,4.12,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.A.1.e,Mathematics,Essential Skills,3.38,4.38,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.A.1.f,Science,Essential Skills,3.12,3.38,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.A.2.a,Critical Thinking,Essential Skills,4.0,4.25,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.A.2.b,Active Learning,Essential Skills,3.5,4.88,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.A.2.c,Learning Strategies,Essential Skills,3.0,3.5,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.A.2.d,Monitoring,Essential Skills,3.12,4.0,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.A.1.a,Reading Comprehension,Essential Skills,3.38,3.5,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.A.1.b,Active Listening,Essential Skills,3.75,4.0,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.A.1.c,Writing,Essential Skills,3.25,3.25,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.A.1.d,Speaking,Essential Skills,3.12,3.38,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.A.1.e,Mathematics,Essential Skills,3.12,3.12,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.A.1.f,Science,Essential Skills,2.75,2.75,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.A.2.a,Critical Thinking,Essential Skills,3.75,3.88,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.A.2.b,Active Learning,Essential Skills,3.12,3.25,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.A.2.c,Learning Strategies,Essential Skills,2.38,2.62,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.A.2.d,Monitoring,Essential Skills,3.0,3.12,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.A.1.a,Reading Comprehension,Essential Skills,3.5,4.25,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.A.1.a,Reading Comprehension,Essential Skills,3.5,4.25,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.A.1.b,Active Listening,Essential Skills,3.38,3.88,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.A.1.b,Active Listening,Essential Skills,3.38,3.88,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.A.1.c,Writing,Essential Skills,3.25,3.62,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.A.1.c,Writing,Essential Skills,3.25,3.62,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.A.1.d,Speaking,Essential Skills,3.12,3.62,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.A.1.d,Speaking,Essential Skills,3.12,3.62,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.A.1.e,Mathematics,Essential Skills,2.75,3.25,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.A.1.e,Mathematics,Essential Skills,2.75,3.25,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.A.1.f,Science,Essential Skills,2.12,1.88,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.A.1.f,Science,Essential Skills,2.12,1.88,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.A.2.a,Critical Thinking,Essential Skills,3.88,4.12,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.A.2.a,Critical Thinking,Essential Skills,3.88,4.12,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.A.2.b,Active Learning,Essential Skills,3.5,3.62,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.A.2.b,Active Learning,Essential Skills,3.5,3.62,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.A.2.c,Learning Strategies,Essential Skills,2.62,3.12,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.A.2.c,Learning Strategies,Essential Skills,2.62,3.12,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.A.2.d,Monitoring,Essential Skills,3.0,3.5,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.A.2.d,Monitoring,Essential Skills,3.0,3.5,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.A.1.a,Reading Comprehension,Essential Skills,3.88,4.62,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.A.1.a,Reading Comprehension,Essential Skills,3.88,4.62,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.A.1.b,Active Listening,Essential Skills,3.5,3.75,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.A.1.b,Active Listening,Essential Skills,3.5,3.75,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.A.1.c,Writing,Essential Skills,3.5,4.12,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.A.1.c,Writing,Essential Skills,3.5,4.12,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.A.1.d,Speaking,Essential Skills,3.62,3.75,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.A.1.d,Speaking,Essential Skills,3.62,3.75,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.A.1.e,Mathematics,Essential Skills,4.38,5.0,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.A.1.e,Mathematics,Essential Skills,4.38,5.0,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.A.1.f,Science,Essential Skills,2.5,2.12,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.A.1.f,Science,Essential Skills,2.5,2.12,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.A.2.a,Critical Thinking,Essential Skills,4.25,4.62,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.A.2.a,Critical Thinking,Essential Skills,4.25,4.62,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.A.2.b,Active Learning,Essential Skills,3.62,4.38,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.A.2.b,Active Learning,Essential Skills,3.62,4.38,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.A.2.c,Learning Strategies,Essential Skills,2.75,3.0,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.A.2.c,Learning Strategies,Essential Skills,2.75,3.0,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.A.2.d,Monitoring,Essential Skills,3.25,3.62,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.A.2.d,Monitoring,Essential Skills,3.25,3.62,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.A.1.a,Reading Comprehension,Essential Skills,4.0,4.25,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.A.1.a,Reading Comprehension,Essential Skills,4.0,4.25,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.A.1.b,Active Listening,Essential Skills,3.88,4.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.A.1.b,Active Listening,Essential Skills,3.88,4.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.A.1.c,Writing,Essential Skills,3.75,4.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.A.1.c,Writing,Essential Skills,3.75,4.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.A.1.d,Speaking,Essential Skills,3.88,4.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.A.1.d,Speaking,Essential Skills,3.88,4.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.A.1.e,Mathematics,Essential Skills,3.5,3.88,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.A.1.e,Mathematics,Essential Skills,3.5,3.88,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.A.1.f,Science,Essential Skills,1.62,0.75,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.A.1.f,Science,Essential Skills,1.62,0.75,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.A.2.a,Critical Thinking,Essential Skills,3.88,4.25,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.A.2.a,Critical Thinking,Essential Skills,3.88,4.25,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.A.2.b,Active Learning,Essential Skills,3.88,4.12,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.A.2.b,Active Learning,Essential Skills,3.88,4.12,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.A.2.c,Learning Strategies,Essential Skills,3.0,3.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.A.2.c,Learning Strategies,Essential Skills,3.0,3.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.A.2.d,Monitoring,Essential Skills,3.12,3.25,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.A.2.d,Monitoring,Essential Skills,3.12,3.25,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.1.a,Social Perceptiveness,Transferable Skills,3.0,3.12,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.1.b,Coordination,Transferable Skills,3.0,3.75,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.1.c,Persuasion,Transferable Skills,2.75,3.5,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.1.d,Negotiation,Transferable Skills,2.5,2.62,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.1.e,Instructing,Transferable Skills,3.0,3.38,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.1.f,Service Orientation,Transferable Skills,2.75,2.88,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.2.i,Complex Problem Solving,Transferable Skills,4.0,4.38,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.3.a,Operations Analysis,Transferable Skills,3.12,3.88,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.3.b,Technology Design,Transferable Skills,3.12,4.12,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.3.c,Equipment Selection,Transferable Skills,1.88,1.75,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.3.d,Installation,Transferable Skills,1.0,0.0,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.3.e,Programming,Transferable Skills,3.62,4.5,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.3.g,Operations Monitoring,Transferable Skills,2.62,2.75,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.3.h,Operation and Control,Transferable Skills,2.0,1.75,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.3.j,Equipment Maintenance,Transferable Skills,1.12,0.25,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.3.k,Troubleshooting,Transferable Skills,2.38,3.0,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.3.l,Repairing,Transferable Skills,1.12,0.25,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.3.m,Quality Control Analysis,Transferable Skills,2.38,2.62,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.4.e,Judgment and Decision Making,Transferable Skills,4.0,4.62,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.4.g,Systems Analysis,Transferable Skills,3.75,4.38,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.4.h,Systems Evaluation,Transferable Skills,3.62,4.88,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.5.a,Time Management,Transferable Skills,3.38,3.88,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.5.b,Management of Financial Resources,Transferable Skills,2.5,2.88,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.5.c,Management of Material Resources,Transferable Skills,2.25,2.62,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,2.B.5.d,Management of Personnel Resources,Transferable Skills,2.88,3.62,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.1.a,Social Perceptiveness,Transferable Skills,3.12,3.0,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.1.b,Coordination,Transferable Skills,3.0,2.88,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.1.c,Persuasion,Transferable Skills,2.62,2.75,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.1.d,Negotiation,Transferable Skills,2.12,2.12,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.1.e,Instructing,Transferable Skills,2.5,3.12,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.1.f,Service Orientation,Transferable Skills,2.25,2.88,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.2.i,Complex Problem Solving,Transferable Skills,3.75,3.88,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.3.a,Operations Analysis,Transferable Skills,3.12,3.75,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.3.b,Technology Design,Transferable Skills,2.75,2.38,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.3.c,Equipment Selection,Transferable Skills,1.0,0.0,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.3.d,Installation,Transferable Skills,1.25,0.38,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.3.e,Programming,Transferable Skills,4.75,4.88,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.3.g,Operations Monitoring,Transferable Skills,2.25,2.12,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.3.h,Operation and Control,Transferable Skills,1.12,0.25,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.3.j,Equipment Maintenance,Transferable Skills,1.0,0.0,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.3.k,Troubleshooting,Transferable Skills,2.25,1.62,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.3.l,Repairing,Transferable Skills,1.0,0.0,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.3.m,Quality Control Analysis,Transferable Skills,3.5,3.5,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.4.e,Judgment and Decision Making,Transferable Skills,3.25,3.25,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.4.g,Systems Analysis,Transferable Skills,3.38,3.25,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.4.h,Systems Evaluation,Transferable Skills,3.12,3.62,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.5.a,Time Management,Transferable Skills,3.12,3.12,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.5.b,Management of Financial Resources,Transferable Skills,2.0,1.5,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.5.c,Management of Material Resources,Transferable Skills,2.0,1.25,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,2.B.5.d,Management of Personnel Resources,Transferable Skills,2.62,2.75,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.1.a,Social Perceptiveness,Transferable Skills,2.88,3.38,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.1.a,Social Perceptiveness,Transferable Skills,2.88,3.38,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.1.b,Coordination,Transferable Skills,3.0,3.12,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.1.b,Coordination,Transferable Skills,3.0,3.12,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.1.c,Persuasion,Transferable Skills,2.75,3.12,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.1.c,Persuasion,Transferable Skills,2.75,3.12,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.1.d,Negotiation,Transferable Skills,2.62,2.88,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.1.d,Negotiation,Transferable Skills,2.62,2.88,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.1.e,Instructing,Transferable Skills,2.88,3.12,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.1.e,Instructing,Transferable Skills,2.88,3.12,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.1.f,Service Orientation,Transferable Skills,2.88,3.0,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.1.f,Service Orientation,Transferable Skills,2.88,3.0,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.2.i,Complex Problem Solving,Transferable Skills,3.38,3.5,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.2.i,Complex Problem Solving,Transferable Skills,3.38,3.5,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.3.a,Operations Analysis,Transferable Skills,3.25,3.12,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.3.a,Operations Analysis,Transferable Skills,3.25,3.12,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.3.b,Technology Design,Transferable Skills,3.38,3.62,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.3.b,Technology Design,Transferable Skills,3.38,3.62,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.3.c,Equipment Selection,Transferable Skills,2.12,1.75,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.3.c,Equipment Selection,Transferable Skills,2.12,1.75,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.3.d,Installation,Transferable Skills,1.88,1.0,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.3.d,Installation,Transferable Skills,1.88,1.0,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.3.e,Programming,Transferable Skills,4.0,4.12,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.3.e,Programming,Transferable Skills,4.0,4.12,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.3.g,Operations Monitoring,Transferable Skills,2.75,2.38,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.3.g,Operations Monitoring,Transferable Skills,2.75,2.38,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.3.h,Operation and Control,Transferable Skills,2.0,1.75,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.3.h,Operation and Control,Transferable Skills,2.0,1.75,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.3.j,Equipment Maintenance,Transferable Skills,1.25,0.25,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.3.j,Equipment Maintenance,Transferable Skills,1.25,0.25,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.3.k,Troubleshooting,Transferable Skills,2.62,2.38,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.3.k,Troubleshooting,Transferable Skills,2.62,2.38,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.3.l,Repairing,Transferable Skills,1.12,0.25,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.3.l,Repairing,Transferable Skills,1.12,0.25,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.3.m,Quality Control Analysis,Transferable Skills,2.75,2.75,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.3.m,Quality Control Analysis,Transferable Skills,2.75,2.75,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.4.e,Judgment and Decision Making,Transferable Skills,3.62,3.75,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.4.e,Judgment and Decision Making,Transferable Skills,3.62,3.75,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.4.g,Systems Analysis,Transferable Skills,3.5,3.88,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.4.g,Systems Analysis,Transferable Skills,3.5,3.88,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.4.h,Systems Evaluation,Transferable Skills,3.38,4.12,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.4.h,Systems Evaluation,Transferable Skills,3.38,4.12,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.5.a,Time Management,Transferable Skills,3.12,3.25,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.5.a,Time Management,Transferable Skills,3.12,3.25,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.5.b,Management of Financial Resources,Transferable Skills,1.75,1.0,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.5.b,Management of Financial Resources,Transferable Skills,1.75,1.0,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.5.c,Management of Material Resources,Transferable Skills,1.62,1.0,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.5.c,Management of Material Resources,Transferable Skills,1.62,1.0,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,2.B.5.d,Management of Personnel Resources,Transferable Skills,2.25,2.62,Direct title match
+Backend Developer,15-1252.00,Software Developers,2.B.5.d,Management of Personnel Resources,Transferable Skills,2.25,2.62,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.1.a,Social Perceptiveness,Transferable Skills,2.88,2.88,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.1.a,Social Perceptiveness,Transferable Skills,2.88,2.88,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.1.b,Coordination,Transferable Skills,2.88,3.0,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.1.b,Coordination,Transferable Skills,2.88,3.0,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.1.c,Persuasion,Transferable Skills,2.75,3.0,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.1.c,Persuasion,Transferable Skills,2.75,3.0,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.1.d,Negotiation,Transferable Skills,2.25,2.25,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.1.d,Negotiation,Transferable Skills,2.25,2.25,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.1.e,Instructing,Transferable Skills,2.75,3.12,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.1.e,Instructing,Transferable Skills,2.75,3.12,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.1.f,Service Orientation,Transferable Skills,2.5,2.75,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.1.f,Service Orientation,Transferable Skills,2.5,2.75,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.2.i,Complex Problem Solving,Transferable Skills,3.75,4.12,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.2.i,Complex Problem Solving,Transferable Skills,3.75,4.12,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.3.a,Operations Analysis,Transferable Skills,1.5,0.75,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.3.a,Operations Analysis,Transferable Skills,1.5,0.75,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.3.b,Technology Design,Transferable Skills,1.62,1.0,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.3.b,Technology Design,Transferable Skills,1.62,1.0,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.3.c,Equipment Selection,Transferable Skills,1.12,0.12,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.3.c,Equipment Selection,Transferable Skills,1.12,0.12,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.3.d,Installation,Transferable Skills,1.0,0.0,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.3.d,Installation,Transferable Skills,1.0,0.0,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.3.e,Programming,Transferable Skills,3.75,3.88,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.3.e,Programming,Transferable Skills,3.75,3.88,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.3.g,Operations Monitoring,Transferable Skills,1.88,1.38,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.3.g,Operations Monitoring,Transferable Skills,1.88,1.38,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.3.h,Operation and Control,Transferable Skills,1.25,0.38,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.3.h,Operation and Control,Transferable Skills,1.25,0.38,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.3.j,Equipment Maintenance,Transferable Skills,1.0,0.0,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.3.j,Equipment Maintenance,Transferable Skills,1.0,0.0,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.3.k,Troubleshooting,Transferable Skills,1.12,0.12,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.3.k,Troubleshooting,Transferable Skills,1.12,0.12,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.3.l,Repairing,Transferable Skills,1.0,0.0,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.3.l,Repairing,Transferable Skills,1.0,0.0,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.3.m,Quality Control Analysis,Transferable Skills,1.88,1.38,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.3.m,Quality Control Analysis,Transferable Skills,1.88,1.38,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.4.e,Judgment and Decision Making,Transferable Skills,3.38,4.0,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.4.e,Judgment and Decision Making,Transferable Skills,3.38,4.0,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.4.g,Systems Analysis,Transferable Skills,2.75,2.88,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.4.g,Systems Analysis,Transferable Skills,2.75,2.88,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.4.h,Systems Evaluation,Transferable Skills,2.75,3.0,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.4.h,Systems Evaluation,Transferable Skills,2.75,3.0,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.5.a,Time Management,Transferable Skills,3.0,2.88,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.5.a,Time Management,Transferable Skills,3.0,2.88,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.5.b,Management of Financial Resources,Transferable Skills,1.38,0.5,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.5.b,Management of Financial Resources,Transferable Skills,1.38,0.5,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.5.c,Management of Material Resources,Transferable Skills,1.5,0.75,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.5.c,Management of Material Resources,Transferable Skills,1.5,0.75,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,2.B.5.d,Management of Personnel Resources,Transferable Skills,2.38,2.38,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,2.B.5.d,Management of Personnel Resources,Transferable Skills,2.38,2.38,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.1.a,Social Perceptiveness,Transferable Skills,2.88,2.88,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.1.a,Social Perceptiveness,Transferable Skills,2.88,2.88,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.1.b,Coordination,Transferable Skills,3.0,3.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.1.b,Coordination,Transferable Skills,3.0,3.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.1.c,Persuasion,Transferable Skills,2.88,3.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.1.c,Persuasion,Transferable Skills,2.88,3.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.1.d,Negotiation,Transferable Skills,2.5,2.88,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.1.d,Negotiation,Transferable Skills,2.5,2.88,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.1.e,Instructing,Transferable Skills,3.0,3.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.1.e,Instructing,Transferable Skills,3.0,3.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.1.f,Service Orientation,Transferable Skills,2.88,2.88,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.1.f,Service Orientation,Transferable Skills,2.88,2.88,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.2.i,Complex Problem Solving,Transferable Skills,3.38,3.75,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.2.i,Complex Problem Solving,Transferable Skills,3.38,3.75,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.a,Operations Analysis,Transferable Skills,1.88,1.62,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.a,Operations Analysis,Transferable Skills,1.88,1.62,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.b,Technology Design,Transferable Skills,1.62,0.88,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.b,Technology Design,Transferable Skills,1.62,0.88,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.c,Equipment Selection,Transferable Skills,1.0,0.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.c,Equipment Selection,Transferable Skills,1.0,0.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.d,Installation,Transferable Skills,1.0,0.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.d,Installation,Transferable Skills,1.0,0.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.e,Programming,Transferable Skills,2.5,2.5,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.e,Programming,Transferable Skills,2.5,2.5,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.g,Operations Monitoring,Transferable Skills,1.75,1.12,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.g,Operations Monitoring,Transferable Skills,1.75,1.12,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.h,Operation and Control,Transferable Skills,1.38,0.38,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.h,Operation and Control,Transferable Skills,1.38,0.38,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.j,Equipment Maintenance,Transferable Skills,1.0,0.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.j,Equipment Maintenance,Transferable Skills,1.0,0.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.k,Troubleshooting,Transferable Skills,1.0,0.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.k,Troubleshooting,Transferable Skills,1.0,0.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.l,Repairing,Transferable Skills,1.0,0.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.l,Repairing,Transferable Skills,1.0,0.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.m,Quality Control Analysis,Transferable Skills,2.0,1.5,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.3.m,Quality Control Analysis,Transferable Skills,2.0,1.5,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.4.e,Judgment and Decision Making,Transferable Skills,3.62,4.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.4.e,Judgment and Decision Making,Transferable Skills,3.62,4.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.4.g,Systems Analysis,Transferable Skills,3.12,3.75,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.4.g,Systems Analysis,Transferable Skills,3.12,3.75,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.4.h,Systems Evaluation,Transferable Skills,3.12,3.75,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.4.h,Systems Evaluation,Transferable Skills,3.12,3.75,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.5.a,Time Management,Transferable Skills,3.12,3.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.5.a,Time Management,Transferable Skills,3.12,3.0,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.5.b,Management of Financial Resources,Transferable Skills,1.88,1.75,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.5.b,Management of Financial Resources,Transferable Skills,1.88,1.75,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.5.c,Management of Material Resources,Transferable Skills,1.75,1.25,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.5.c,Management of Material Resources,Transferable Skills,1.75,1.25,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,2.B.5.d,Management of Personnel Resources,Transferable Skills,2.12,2.0,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,2.B.5.d,Management of Personnel Resources,Transferable Skills,2.12,2.0,Related occupation proxy

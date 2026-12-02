@@ -1,0 +1,3 @@
+dataset_sources/onet/essential_skills.csv -whitespace
+dataset_sources/onet/software_skills.csv -whitespace
+dataset_sources/onet/transferable_skills.csv -whitespace

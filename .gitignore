@@ -1,0 +1,33 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+venv313/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local databases
+*.sqlite3
+*.db
+
+# Operating system
+.DS_Store
+Thumbs.db

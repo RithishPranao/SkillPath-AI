@@ -1,0 +1,33 @@
+Career,O*NET-SOC Code,Occupation,SkillPath AI Domain,O*NET Skill,Skill Group,Importance,Level,Mapping Type
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,Python,Programming,Transferable Skills,3.62,4.5,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,Python,Programming,Transferable Skills,4.75,4.88,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,Python,Programming,Transferable Skills,4.0,4.12,Direct title match
+Backend Developer,15-1252.00,Software Developers,Python,Programming,Transferable Skills,4.0,4.12,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,Python,Programming,Transferable Skills,3.75,3.88,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,Python,Programming,Transferable Skills,3.75,3.88,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,Python,Programming,Transferable Skills,2.5,2.5,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,Python,Programming,Transferable Skills,2.5,2.5,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,DSA,Complex Problem Solving,Transferable Skills,4.0,4.38,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,DSA,Complex Problem Solving,Transferable Skills,3.75,3.88,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,DSA,Complex Problem Solving,Transferable Skills,3.38,3.5,Direct title match
+Backend Developer,15-1252.00,Software Developers,DSA,Complex Problem Solving,Transferable Skills,3.38,3.5,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,DSA,Complex Problem Solving,Transferable Skills,3.75,4.12,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,DSA,Complex Problem Solving,Transferable Skills,3.75,4.12,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,DSA,Complex Problem Solving,Transferable Skills,3.38,3.75,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,DSA,Complex Problem Solving,Transferable Skills,3.38,3.75,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,Problem Solving,Critical Thinking,Essential Skills,4.0,4.25,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,Problem Solving,Critical Thinking,Essential Skills,3.75,3.88,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,Problem Solving,Critical Thinking,Essential Skills,3.88,4.12,Direct title match
+Backend Developer,15-1252.00,Software Developers,Problem Solving,Critical Thinking,Essential Skills,3.88,4.12,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,Problem Solving,Critical Thinking,Essential Skills,4.25,4.62,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,Problem Solving,Critical Thinking,Essential Skills,4.25,4.62,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,Problem Solving,Critical Thinking,Essential Skills,3.88,4.25,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,Problem Solving,Critical Thinking,Essential Skills,3.88,4.25,Related occupation proxy
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,Problem Solving,Complex Problem Solving,Transferable Skills,4.0,4.38,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,Problem Solving,Complex Problem Solving,Transferable Skills,3.75,3.88,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,Problem Solving,Complex Problem Solving,Transferable Skills,3.38,3.5,Direct title match
+Backend Developer,15-1252.00,Software Developers,Problem Solving,Complex Problem Solving,Transferable Skills,3.38,3.5,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,Problem Solving,Complex Problem Solving,Transferable Skills,3.75,4.12,Direct title match
+Machine Learning Developer,15-2051.00,Data Scientists,Problem Solving,Complex Problem Solving,Transferable Skills,3.75,4.12,Related occupation proxy
+Data Analyst,15-2051.01,Business Intelligence Analysts,Problem Solving,Complex Problem Solving,Transferable Skills,3.38,3.75,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,Problem Solving,Complex Problem Solving,Transferable Skills,3.38,3.75,Related occupation proxy

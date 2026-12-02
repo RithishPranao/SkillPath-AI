@@ -1,0 +1,9 @@
+Career,ONET_Code,ONET_Occupation,Mapping_Type
+AI / ML Engineer,15-1221.00,Computer and Information Research Scientists,Related occupation proxy
+Data Scientist,15-2051.00,Data Scientists,Direct title match
+Data Analyst,15-2051.01,Business Intelligence Analysts,Related occupation proxy
+Python Developer,15-1251.00,Computer Programmers,Related occupation proxy
+Software Developer,15-1252.00,Software Developers,Direct title match
+Backend Developer,15-1252.00,Software Developers,Related occupation proxy
+Machine Learning Developer,15-2051.00,Data Scientists,Related occupation proxy
+Business / Data Intelligence Analyst,15-2051.01,Business Intelligence Analysts,Related occupation proxy
